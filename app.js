@@ -656,10 +656,10 @@ async function loadDates() {
     l.reschedule_hours ??
     0;
 
-  $("availabilityNote").style.whiteSpace = "pre-line";
-  $("availabilityNote").textContent =
-    `Bookings available for the next ${bookingHorizon} days.\n` + 'Please book at least ${minimumNotice} hours in advance. \n` +
-    `Cancellation: ${cancellationHours} hours. \n` +
+$("availabilityNote").style.whiteSpace = "pre-line";
+$("availabilityNote").textContent =
+    `Bookings are available for the next ${bookingHorizon} days and must be made at least ${minimumNotice} hours in advance.\n` +
+    `Cancellation: ${cancellationHours} hours.\n` +
     `Reschedule: ${rescheduleHours} hours.`;
 
   /*
