@@ -659,8 +659,8 @@ async function loadDates() {
   $("availabilityNote").style.whiteSpace = "pre-line";
   $("availabilityNote").textContent = `MINIMUM REQUIREMENTS
 Booking: ${minimumNotice} hours in advance 
-Cancellation: ${cancellationHours} hours
-Reschedule: ${rescheduleHours} hours
+Cancellation: ${cancellationHours} hours in advance
+Reschedule: ${rescheduleHours} hours in advance
 
 Availability Displayed: next ${bookingHorizon} days`;
 
