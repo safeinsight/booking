@@ -657,12 +657,12 @@ async function loadDates() {
     0;
 
   $("availabilityNote").style.whiteSpace = "pre-line";
-  $("availabilityNote").textContent = `Availability Displayed: next ${bookingHorizon} days
-
-MINIMUM REQUIREMENTS
+  $("availabilityNote").textContent = `MINIMUM REQUIREMENTS
 Booking: ${minimumNotice} hours in advance 
 Cancellation: ${cancellationHours} hours
-Reschedule: ${rescheduleHours} hours`;
+Reschedule: ${rescheduleHours} hours
+
+Availability Displayed: next ${bookingHorizon} days`;
 
   /*
    * loadBookingContext() already loaded the complete
